@@ -1,0 +1,7 @@
+dist/
+.mypy_cache/
+.vscode/
+.env.local
+__pycache__/
+.venv/
+*.pyc
