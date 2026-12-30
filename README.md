@@ -1,0 +1,1 @@
+Deduplicates VCF contact entries piped from the clipboard into plain text lines while enforcing a strict maximum output line cap.
